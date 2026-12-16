@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arshitha T – Software Developer</title>
+<meta name="description" content="Portfolio of Arshitha T, a Computer Science student and software developer looking for entry-level Python and web development roles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#13151f; --surface:#1b1e2c; --line:#2c3044;
+  --text:#e9e8f2; --muted:#a2a4b9; --accent:#9db4ff; --accent-ink:#10132a;
+  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"Figtree","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{padding:22px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font:700 1.15rem var(--display);color:var(--text);text-decoration:none}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-weight:500;font-size:.95rem}
+nav a:hover{color:var(--text)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:64px 0 88px}
+h1{font:700 clamp(2.8rem,7vw,5rem)/1 var(--display);letter-spacing:-.03em;margin:0 0 20px}
+.role{font:500 1.35rem/1.35 var(--display);color:var(--accent);margin:0 0 16px}
+.lede{color:var(--muted);max-width:34em;margin:0 0 30px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--accent);color:var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn:hover{background:var(--text);border-color:var(--text);color:var(--accent-ink)}
+.code{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px 24px;font:400 .95rem/1.8 ui-monospace,"Cascadia Code",Consolas,monospace;color:var(--text);overflow-x:auto}
+.code .k{color:var(--accent)} .code .s{color:#f0c987} .code .c{color:var(--muted)}
+section{padding:56px 0;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:200px 1fr;gap:32px}
+h2{font:700 1.5rem var(--display);margin:0;letter-spacing:-.01em}
+.row>div>*:first-child{margin-top:0}
+p{margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.chips li{background:var(--surface);border:1px solid var(--line);padding:6px 16px;border-radius:999px;font-weight:500}
+.chips li.soft{color:var(--muted);border-style:dashed}
+.item{margin-bottom:28px}
+.item h3{font:600 1.15rem var(--body);margin:0}
+.meta{color:var(--muted);font-size:.95rem;margin:2px 0 8px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin-bottom:16px}
+.card h3{font:600 1.1rem var(--body);margin:0 0 6px}
+.card p{margin:0;color:var(--muted)}
+.card.empty{border-style:dashed;background:transparent}
+.edu{list-style:none;margin:0;padding:0}
+.edu li{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid var(--line)}
+.edu li:last-child{border:0}
+.edu strong{display:block;font-weight:600}
+.edu span{color:var(--muted);font-size:.95rem}
+.edu .r{text-align:right;white-space:nowrap}
+.contact a{display:inline-block;margin:0 22px 8px 0;font-weight:600}
+footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;gap:36px;padding:36px 0 56px}
+  .row{grid-template-columns:1fr;gap:16px}
+  .edu li{flex-direction:column;gap:2px}
+  .edu .r{text-align:left;white-space:normal}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">Arshitha T</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <h1>Arshitha T</h1>
+        <p class="role">Software developer, learning Python and the web</p>
+        <p class="lede">Final-year Computer Science student in Kerala with 1 year 9 months of work experience. I’m looking for an entry-level Software Developer, Python Developer, or Web Development role.</p>
+        <div class="actions">
+          <a class="btn primary" href="#contact">Get in touch</a>
+          <a class="btn" href="https://github.com/arshitha610">View GitHub</a>
+        </div>
+      </div>
+      <div class="code" aria-label="Short profile written as Python code">
+<span class="k">arshitha</span> = {
+  <span class="s">"role"</span>: <span class="s">"Software Developer"</span>,
+  <span class="s">"studying"</span>: <span class="s">"B.Tech CSE, 2027"</span>,
+  <span class="s">"experience"</span>: <span class="s">"1 yr 9 months"</span>,
+  <span class="s">"skills"</span>: [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"Python"</span>],
+  <span class="s">"open_to"</span>: <span class="s">"entry-level roles"</span>,
+}
+      </div>
+    </div>
+
+    <section id="about" class="row">
+      <h2>About</h2>
+      <div>
+        <p>I’m a Computer Science and Engineering student with a Diploma in Computer Science. Before my B.Tech, I worked as a Software Developer at DLI-IT Group, where I learned to work in a team and adapt to what the job needed.</p>
+        <p>I’m now building my Python skills and using what I learn to make small, working projects.</p>
+        <h3 style="font:600 1.05rem var(--body);margin:28px 0 12px">Skills</h3>
+        <ul class="chips">
+          <li>HTML</li><li>CSS</li><li>Python</li>
+          <li class="soft">Problem-solving</li><li class="soft">Teamwork</li><li class="soft">Communication</li><li class="soft">Adaptability</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="experience" class="row">
+      <h2>Experience</h2>
+      <div>
+        <div class="item">
+          <h3>Software Developer, DLI-IT Group</h3>
+          <p class="meta">Vallikkunnu, Malappuram · December 2022 – August 2024</p>
+          <p>Supported software development work in a professional IT team for 1 year and 9 months.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="row">
+      <h2>Projects</h2>
+      <div>
+        <div class="card">
+          <h3>Seminar: Autonomous Multi-Agent Architecture for Intelligent Precision Farming</h3>
+          <p>A presentation on an IEEE paper about agentic AI and multi-agent reinforcement learning for sensor-network routing in precision agriculture.</p>
+        </div>
+        <div class="card">
+          <h3>Care and Cure Hospital Management</h3>
+          <p>Diploma project: a hospital management system.</p>
+        </div>
+        <div class="card">
+          <h3>Personal Portfolio Website</h3>
+          <p>A responsive, dark-theme website that shows my skills, experience and education. Built with HTML and CSS.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="row">
+      <h2>Education</h2>
+      <ul class="edu">
+        <li><div><strong>B.Tech, Computer Science and Engineering</strong><span>KMCT College of Engineering</span></div><div class="r"><strong>Expected 2027</strong><span>CGPA 7.3 so far</span></div></li>
+        <li><div><strong>Diploma in Computer Science</strong><span>SSMPTC, Tirur</span></div><div class="r"><strong>CGPA 8.27</strong></div></li>
+        <li><div><strong>Higher Secondary, CSIT</strong><span>GVHSS Chelari</span></div><div class="r"><strong>2019</strong></div></li>
+        <li><div><strong>Secondary School (Class 10)</strong><span>CBHSS Vallikunnu</span></div><div class="r"><strong>2017</strong><span>96%</span></div></li>
+      </ul>
+    </section>
+
+    <section id="contact" class="row contact">
+      <h2>Contact</h2>
+      <div>
+        <p>I’m open to entry-level Software Developer, Python Developer, and Web Development roles. The quickest way to reach me is by email.</p>
+        <a href="mailto:tarshithat@gmail.com">tarshithat@gmail.com</a>
+        <a href="https://www.linkedin.com/in/arshitha-therani-a87336251">LinkedIn</a>
+        <a href="https://github.com/arshitha610">GitHub</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Arshitha T · Malappuram, Kerala</div>
+</footer>
+</body>
+</html>
